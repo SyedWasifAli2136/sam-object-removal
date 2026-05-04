@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+env/
+.venv
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# SAM model checkpoint — too large for git (~2.4GB)
+*.pth
+*.pt
+
+# Input/output images
+samples/*
+!samples/.gitkeep
+output_mask.png
+output_removed.png
+*.jpg
+*.jpeg
+*.png
+*.bmp
+
+# Logs
+*.log
